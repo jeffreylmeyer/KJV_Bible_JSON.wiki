@@ -6,3 +6,4 @@ which can search the entire Bible texts in a split-second for short phrases.
 
 There is no warranty implied on this project.
 I will support it as much as possible, when I have time, though.
+
